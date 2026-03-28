@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+
+# Compiled C4D plugin binary (optional: remove this line to include it)
+c4d_plugin/*.pyp
